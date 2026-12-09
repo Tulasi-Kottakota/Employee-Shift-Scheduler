@@ -1,0 +1,9 @@
+[
+    {
+        "employee_id": "E101",
+        "name": "Tulasi",
+        "age": 23,
+        "department": "IT",
+        "active": true
+    }
+]
